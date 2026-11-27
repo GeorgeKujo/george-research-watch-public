@@ -1,7 +1,7 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "service": "George Research Watch",
-  "generated_at": "2026-11-27T14:38:08.093399+00:00",
+  "generated_at": "2026-11-27T15:34:17.091807+00:00",
   "papers": [
     {
       "doi": "10.1016/j.idm.2024.08.002",
@@ -13,6 +13,8 @@
         "Hiroshi Nishiura"
       ],
       "publication": "Infectious Disease Modelling",
+      "year": 2024,
+      "research_field": "policy",
       "paper_url": "https://doi.org/10.1016/j.idm.2024.08.002",
       "pubpeer_url": "https://pubpeer.com/publications/006E814E6DBD88C41F9E00923645D0"
     },
@@ -84,6 +86,8 @@
         "Motoi Suzuki"
       ],
       "publication": "Vaccine",
+      "year": 2024,
+      "research_field": "vaccines",
       "paper_url": "https://doi.org/10.1016/j.vaccine.2023.12.033",
       "pubpeer_url": null
     },
@@ -96,6 +100,8 @@
         "Takahiro Tabuchi"
       ],
       "publication": "Vaccine",
+      "year": 2025,
+      "research_field": "information",
       "paper_url": "https://doi.org/10.1016/j.vaccine.2025.127273",
       "pubpeer_url": "https://pubpeer.com/publications/3DACFE61A766A20E89D42E2177C585"
     },
@@ -134,6 +140,8 @@
         "Konosuke Morimoto"
       ],
       "publication": "Vaccine",
+      "year": 2026,
+      "research_field": "vaccines",
       "paper_url": "https://doi.org/10.1016/j.vaccine.2026.128544",
       "pubpeer_url": null
     },
@@ -146,6 +154,8 @@
         "Hiroshi Nishiura"
       ],
       "publication": "Epidemiology and Infection",
+      "year": 2026,
+      "research_field": "epidemiology",
       "paper_url": "https://doi.org/10.1017/s0950268826101873",
       "pubpeer_url": null
     },
@@ -161,6 +171,8 @@
         "Chiaki Onita"
       ],
       "publication": "Scientific Reports",
+      "year": 2023,
+      "research_field": "policy",
       "paper_url": "https://doi.org/10.1038/s41598-023-34498-w",
       "pubpeer_url": "https://pubpeer.com/publications/F695FA237DD0D31B8AA36ADE2F17D6"
     },
@@ -177,6 +189,8 @@
         "Hiroshi Nishiura"
       ],
       "publication": "Scientific Reports",
+      "year": 2023,
+      "research_field": "vaccines",
       "paper_url": "https://doi.org/10.1038/s41598-023-44942-6",
       "pubpeer_url": "https://pubpeer.com/publications/C8F81075DD67059C6CA7E76D420608"
     },
@@ -193,6 +207,8 @@
         "Yasuyuki Taki"
       ],
       "publication": "Critical Public Health",
+      "year": 2026,
+      "research_field": "nutrition",
       "paper_url": "https://doi.org/10.1080/09581596.2025.2598713",
       "pubpeer_url": null
     },
@@ -207,6 +223,8 @@
         "Hiroshi Nishiura"
       ],
       "publication": "Royal Society Open Science",
+      "year": 2021,
+      "research_field": "epidemiology",
       "paper_url": "https://doi.org/10.1098/rsos.202169",
       "pubpeer_url": null
     },
@@ -216,6 +234,8 @@
       "title_ja": "オミクロン株流行期における従来型COVID-19ワクチンのCOVID-19重症化予防効果：日本・岡山県の住民を対象とした研究",
       "authors": [],
       "publication": "JMA Journal",
+      "year": 2023,
+      "research_field": "vaccines",
       "paper_url": "https://doi.org/10.31662/jmaj.2023-0019",
       "pubpeer_url": null
     },
@@ -228,6 +248,8 @@
         "Takahiro Tabuchi"
       ],
       "publication": "Frontiers in Public Health",
+      "year": 2026,
+      "research_field": "information",
       "paper_url": "https://doi.org/10.3389/fpubh.2026.1805589",
       "pubpeer_url": "https://pubpeer.com/publications/101E98C931425D9FB901DE75456843"
     },
@@ -240,6 +262,8 @@
         "Hiroshi Nishiura"
       ],
       "publication": "Journal of Clinical Medicine",
+      "year": 2021,
+      "research_field": "policy",
       "paper_url": "https://doi.org/10.3390/jcm10030398",
       "pubpeer_url": null
     },
@@ -252,9 +276,23 @@
         "Ryuta Kawashima"
       ],
       "publication": "Viruses",
+      "year": 2023,
+      "research_field": "epidemiology",
       "paper_url": "https://doi.org/10.3390/v15010223",
       "pubpeer_url": null
     }
   ],
-  "commentaries": []
+  "commentaries": [],
+  "related_resources": [
+    {
+      "title_ja": "George Kujo — 公式サイト・研究活動",
+      "title_en": "George Kujo — Research & writing",
+      "url": "https://georgekujo.com/"
+    },
+    {
+      "title_ja": "George Reader — 関連記事を読む",
+      "title_en": "George Reader — Related reading",
+      "url": "https://georgekujo.com/george-reader/"
+    }
+  ]
 }
