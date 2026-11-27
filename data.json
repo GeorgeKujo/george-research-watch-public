@@ -1,0 +1,260 @@
+{
+  "schema_version": 1,
+  "service": "George Research Watch",
+  "generated_at": "2026-11-27T14:38:08.093399+00:00",
+  "papers": [
+    {
+      "doi": "10.1016/j.idm.2024.08.002",
+      "title": "Epidemiological impact of revoking mask-wearing recommendation on COVID-19 transmission in Tokyo, Japan",
+      "title_ja": "日本・東京におけるマスク着用推奨の撤廃がCOVID-19伝播に及ぼす疫学的影響",
+      "authors": [
+        "Mayu Nagata",
+        "Yuta Okada",
+        "Hiroshi Nishiura"
+      ],
+      "publication": "Infectious Disease Modelling",
+      "paper_url": "https://doi.org/10.1016/j.idm.2024.08.002",
+      "pubpeer_url": "https://pubpeer.com/publications/006E814E6DBD88C41F9E00923645D0"
+    },
+    {
+      "doi": "10.1016/j.vaccine.2023.12.033",
+      "title": "COVID-19 vaccine effectiveness against severe COVID-19 requiring oxygen therapy, invasive mechanical ventilation, and death in Japan: A multicenter case-control study (MOTIVATE study)",
+      "title_ja": "日本における酸素療法・侵襲的人工呼吸管理を要する重症COVID-19および死亡に対するCOVID-19ワクチンの有効性：多施設症例対照研究（MOTIVATE研究）",
+      "authors": [
+        "Takeshi Arashiro",
+        "Maki Miwa",
+        "Hidenori Nakagawa",
+        "Junpei Takamatsu",
+        "Kunihiro Oba",
+        "Satoshi Fujimi",
+        "Hitoshi Kikuchi",
+        "Takamasa Iwasawa",
+        "Fumiko Kanbe",
+        "Keisuke Oyama",
+        "Masayuki Kanai",
+        "Yoshitaka Ogata",
+        "Takanori Asakura",
+        "Takahiro Asami",
+        "Keiko Mizuno",
+        "Manabu Sugita",
+        "Torahiko Jinta",
+        "Yusuke Nishida",
+        "Hideaki Kato",
+        "Kazuaki Atagi",
+        "Taiki Higaki",
+        "Yoshio Nakano",
+        "Takeya Tsutsumi",
+        "Kent Doi",
+        "Shu Okugawa",
+        "Akihiro Ueda",
+        "Akira Nakamura",
+        "Toru Yoshida",
+        "Kaoru Shimada-Sammori",
+        "Keiki Shimizu",
+        "Yasuo Fujita",
+        "Yasumi Okochi",
+        "Kentaro Tochitani",
+        "Asuka Nakanishi",
+        "Hiroshi Rinka",
+        "Daisuke Taniyama",
+        "Asase Yamaguchi",
+        "Toshio Uchikura",
+        "Maiko Matsunaga",
+        "Hiromi Aono",
+        "Masanari Hamaguchi",
+        "Kentaro Motoda",
+        "Sohei Nakayama",
+        "Kei Yamamoto",
+        "Hideaki Oka",
+        "Katsushi Tanaka",
+        "Takeshi Inoue",
+        "Mieko Kobayashi",
+        "Shigeki Fujitani",
+        "Maki Tsukahara",
+        "Saki Takeda",
+        "Ashley Stucky",
+        "Tadaki Suzuki",
+        "Chris Smith",
+        "Martin Hibberd",
+        "Koya Ariyoshi",
+        "Yuji Fujino",
+        "Yuzo Arima",
+        "Shinhiro Takeda",
+        "Satoru Hashimoto",
+        "Motoi Suzuki"
+      ],
+      "publication": "Vaccine",
+      "paper_url": "https://doi.org/10.1016/j.vaccine.2023.12.033",
+      "pubpeer_url": null
+    },
+    {
+      "doi": "10.1016/j.vaccine.2025.127273",
+      "title": "Impact of COVID-19 vaccination by implementation timing and coverage rate in relation to misinformation prevalence in Japan",
+      "title_ja": "日本の誤情報の広がりに関連した、実施時期・接種率別のCOVID-19ワクチン接種の影響",
+      "authors": [
+        "Yuki Furuse",
+        "Takahiro Tabuchi"
+      ],
+      "publication": "Vaccine",
+      "paper_url": "https://doi.org/10.1016/j.vaccine.2025.127273",
+      "pubpeer_url": "https://pubpeer.com/publications/3DACFE61A766A20E89D42E2177C585"
+    },
+    {
+      "doi": "10.1016/j.vaccine.2026.128544",
+      "title": "Effectiveness of JN.1-adapted COVID-19 vaccine against medically attended SARS-CoV-2 infection and COVID-19 hospitalization in adults in Japan, from October 2024 to April 2025: VERSUS",
+      "title_ja": "2024年10月～2025年4月の日本の成人における、医療受診を伴うSARS-CoV-2感染およびCOVID-19入院に対するJN.1対応COVID-19ワクチンの有効性：VERSUS",
+      "authors": [
+        "Haruka Maeda",
+        "Nobuo Saito",
+        "Ataru Igarashi",
+        "Masayuki Ishida",
+        "Mayumi Terada",
+        "Ryosuke Osawa",
+        "Naoto Hosokawa",
+        "Kei Nakashima",
+        "Iori Motohashi",
+        "Hiroshi Kamura",
+        "Tomoichiro Hayakawa",
+        "Osamu Teshigahara",
+        "Sadaharu Asami",
+        "Satoshi Kudo",
+        "Takashi Matono",
+        "Rentaro Oda",
+        "Yasuji Ohara",
+        "Toru Morikawa",
+        "Yukihiro Sugimoto",
+        "Haruki Imura",
+        "Eiichiro Sando",
+        "Osamu Kuwamitsu",
+        "Tomoo Kishaba",
+        "Azusa Fujisawa",
+        "Sayaka Ohno",
+        "Shingo Masuda",
+        "Motoi Suzuki",
+        "Konosuke Morimoto"
+      ],
+      "publication": "Vaccine",
+      "paper_url": "https://doi.org/10.1016/j.vaccine.2026.128544",
+      "pubpeer_url": null
+    },
+    {
+      "doi": "10.1017/s0950268826101873",
+      "title": "Using forensic autopsy data to estimate the age-specific infection fatality risk of COVID-19",
+      "title_ja": "法医解剖データを用いたCOVID-19の年齢別感染致死リスクの推定",
+      "authors": [
+        "Yuri Amemiya",
+        "Hiroshi Nishiura"
+      ],
+      "publication": "Epidemiology and Infection",
+      "paper_url": "https://doi.org/10.1017/s0950268826101873",
+      "pubpeer_url": null
+    },
+    {
+      "doi": "10.1038/s41598-023-34498-w",
+      "title": "Investigating the epidemiological and economic effects of a third-party certification policy for restaurants with COVID-19 prevention measures",
+      "title_ja": "COVID-19予防対策を実施する飲食店への第三者認証政策が疫学・経済に及ぼす影響の検討",
+      "authors": [
+        "Kazuya Hirokawa",
+        "Jumpei Hirota",
+        "Daiji Kawaguchi",
+        "Yusuke Masaki",
+        "Chiaki Onita"
+      ],
+      "publication": "Scientific Reports",
+      "paper_url": "https://doi.org/10.1038/s41598-023-34498-w",
+      "pubpeer_url": "https://pubpeer.com/publications/F695FA237DD0D31B8AA36ADE2F17D6"
+    },
+    {
+      "doi": "10.1038/s41598-023-44942-6",
+      "title": "Evaluating the COVID-19 vaccination program in Japan, 2021 using the counterfactual reproduction number",
+      "title_ja": "反実仮想再生産数を用いた2021年の日本のCOVID-19ワクチン接種プログラムの評価",
+      "authors": [
+        "Taishi Kayano",
+        "Yura Ko",
+        "Kanako Otani",
+        "Tetsuro Kobayashi",
+        "Motoi Suzuki",
+        "Hiroshi Nishiura"
+      ],
+      "publication": "Scientific Reports",
+      "paper_url": "https://doi.org/10.1038/s41598-023-44942-6",
+      "pubpeer_url": "https://pubpeer.com/publications/C8F81075DD67059C6CA7E76D420608"
+    },
+    {
+      "doi": "10.1080/09581596.2025.2598713",
+      "title": "Consumption of dewaxed brown rice for a six-month period improves cognitive function in older adults: an open-label trial",
+      "title_ja": "6か月間の脱ろう玄米摂取は高齢者の認知機能を改善する：非盲検試験",
+      "authors": [
+        "Michio Takahashi",
+        "Yuji Takano",
+        "Keisuke Kokubun",
+        "Naoki Nishiyama",
+        "Keiji Saika",
+        "Yasuyuki Taki"
+      ],
+      "publication": "Critical Public Health",
+      "paper_url": "https://doi.org/10.1080/09581596.2025.2598713",
+      "pubpeer_url": null
+    },
+    {
+      "doi": "10.1098/rsos.202169",
+      "title": "Projecting a second wave of COVID-19 in Japan with variable interventions in high-risk settings",
+      "title_ja": "高リスク環境における介入の違いを考慮した日本のCOVID-19第2波の予測",
+      "authors": [
+        "Sung-mok Jung",
+        "Akira Endo",
+        "Ryo Kinoshita",
+        "Hiroshi Nishiura"
+      ],
+      "publication": "Royal Society Open Science",
+      "paper_url": "https://doi.org/10.1098/rsos.202169",
+      "pubpeer_url": null
+    },
+    {
+      "doi": "10.31662/jmaj.2023-0019",
+      "title": "Effectiveness of the Original COVID-19 Vaccine against COVID-19 Exacerbations during the Omicron Wave: A Population-based Study in Okayama, Japan",
+      "title_ja": "オミクロン株流行期における従来型COVID-19ワクチンのCOVID-19重症化予防効果：日本・岡山県の住民を対象とした研究",
+      "authors": [],
+      "publication": "JMA Journal",
+      "paper_url": "https://doi.org/10.31662/jmaj.2023-0019",
+      "pubpeer_url": null
+    },
+    {
+      "doi": "10.3389/fpubh.2026.1805589",
+      "title": "Vaccine-related misinformation and attitude toward COVID-19 vaccination in Japan",
+      "title_ja": "日本におけるワクチン関連の誤情報とCOVID-19ワクチン接種に対する態度",
+      "authors": [
+        "Yuki Furuse",
+        "Takahiro Tabuchi"
+      ],
+      "publication": "Frontiers in Public Health",
+      "paper_url": "https://doi.org/10.3389/fpubh.2026.1805589",
+      "pubpeer_url": "https://pubpeer.com/publications/101E98C931425D9FB901DE75456843"
+    },
+    {
+      "doi": "10.3390/jcm10030398",
+      "title": "“Go To Travel” Campaign and Travel-Associated Coronavirus Disease 2019 Cases: A Descriptive Analysis, July–August 2020",
+      "title_ja": "「Go To Travel」キャンペーンと旅行関連COVID-19症例：2020年7～8月の記述的分析",
+      "authors": [
+        "Asami Anzai",
+        "Hiroshi Nishiura"
+      ],
+      "publication": "Journal of Clinical Medicine",
+      "paper_url": "https://doi.org/10.3390/jcm10030398",
+      "pubpeer_url": null
+    },
+    {
+      "doi": "10.3390/v15010223",
+      "title": "Disappearance and Re-Emergence of Influenza during the COVID-19 Pandemic: Association with Infection Control Measures",
+      "title_ja": "COVID-19パンデミック中のインフルエンザの消失と再出現：感染対策との関連",
+      "authors": [
+        "Hikaru Takeuchi",
+        "Ryuta Kawashima"
+      ],
+      "publication": "Viruses",
+      "paper_url": "https://doi.org/10.3390/v15010223",
+      "pubpeer_url": null
+    }
+  ],
+  "commentaries": []
+}
