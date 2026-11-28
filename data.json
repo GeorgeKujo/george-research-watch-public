@@ -1,7 +1,7 @@
 {
-  "schema_version": 5,
+  "schema_version": 6,
   "service": "George Research Watch",
-  "generated_at": "2026-11-28T02:25:55.185370+00:00",
+  "generated_at": "2026-11-28T02:40:05.835429+00:00",
   "papers": [
     {
       "doi": "10.1016/j.idm.2024.08.002",
@@ -307,5 +307,1717 @@
       "title_en": "George Reader — Related reading",
       "url": "https://georgekujo.com/george-reader/"
     }
-  ]
+  ],
+  "pubpeer_data": [
+    {
+      "doi": "10.1016/j.idm.2024.08.002",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": 1,
+        "delta": 0,
+        "availability": "known",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": "2026-11-17",
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": 1,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.vaccine.2023.12.033",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": null,
+        "delta": null,
+        "availability": "unknown",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": null,
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.vaccine.2025.127273",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": 1,
+        "delta": 0,
+        "availability": "known",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": "2026-08-10",
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": 1,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.1016/j.vaccine.2026.128544",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": null,
+        "delta": null,
+        "availability": "unknown",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": null,
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.1017/s0950268826101873",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": null,
+        "delta": null,
+        "availability": "unknown",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": null,
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-023-34498-w",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": 1,
+        "delta": 0,
+        "availability": "known",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": "2026-11-25",
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": 1,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-023-44942-6",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": 15,
+        "delta": 0,
+        "availability": "known",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": "2026-11-04",
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": 15,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.1080/09581596.2025.2598713",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": null,
+        "delta": null,
+        "availability": "unknown",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": null,
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.1098/rsos.202169",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": null,
+        "delta": null,
+        "availability": "unknown",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": null,
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.31662/jmaj.2023-0019",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": null,
+        "delta": null,
+        "availability": "unknown",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": null,
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.3389/fpubh.2026.1805589",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": 3,
+        "delta": 0,
+        "availability": "known",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": "2026-08-07",
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": 3,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/jcm10030398",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": null,
+        "delta": null,
+        "availability": "unknown",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": null,
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    },
+    {
+      "doi": "10.3390/v15010223",
+      "permissions": {
+        "counts": "479622cab2ae385dda7cce50a30ef3dd8a97d99cd60f6f4e64b9f0883e4b7a5b",
+        "last_comment": "43dadedfb9ce041bb571379f7145e0201793e13ded3b1ff3d2ae63487ac4ca37",
+        "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
+      },
+      "counts": {
+        "count": null,
+        "delta": null,
+        "availability": "unknown",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "last_comment": {
+        "date": null,
+        "precision": "day",
+        "observed_at": "2026-11-28T02:36:42.123031+00:00",
+        "source": "official_cache",
+        "source_fetched_at": null,
+        "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+      },
+      "history": [
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:16:26.438768+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:16:26.438768+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:17:36.452422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:17:36.452422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:29:14.885522+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:29:14.885522+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:30:20.201638+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:30:20.201638+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:12.500643+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:12.500643+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:34:15.678875+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:34:15.678875+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T13:36:20.599018+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T13:36:20.599018+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:10:18.208970+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:10:18.208970+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T14:19:05.020642+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T14:19:05.020642+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-27T15:23:24.068145+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-27T15:23:24.068145+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:23:45.996738+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:23:45.996738+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T00:57:53.251116+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T00:57:53.251116+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-11-28T02:36:42.123031+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-11-28T02:36:42.123031+00:00"
+        }
+      ]
+    }
+  ],
+  "pubpeer_summary": {
+    "confirmed_comments": 21,
+    "papers_with_comments": 5,
+    "known_papers": 5,
+    "unknown_or_unpublished": 8,
+    "observed_at": "2026-11-28T02:36:42.123031+00:00"
+  }
 }
