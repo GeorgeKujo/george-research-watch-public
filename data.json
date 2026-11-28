@@ -1,7 +1,7 @@
 {
-  "schema_version": 2,
+  "schema_version": 3,
   "service": "George Research Watch",
-  "generated_at": "2026-11-27T15:34:17.091807+00:00",
+  "generated_at": "2026-11-28T00:39:55.263985+00:00",
   "papers": [
     {
       "doi": "10.1016/j.idm.2024.08.002",
@@ -16,7 +16,8 @@
       "year": 2024,
       "research_field": "policy",
       "paper_url": "https://doi.org/10.1016/j.idm.2024.08.002",
-      "pubpeer_url": "https://pubpeer.com/publications/006E814E6DBD88C41F9E00923645D0"
+      "pubpeer_url": "https://pubpeer.com/publications/006E814E6DBD88C41F9E00923645D0",
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1016%2Fj.idm.2024.08.002"
     },
     {
       "doi": "10.1016/j.vaccine.2023.12.033",
@@ -89,7 +90,8 @@
       "year": 2024,
       "research_field": "vaccines",
       "paper_url": "https://doi.org/10.1016/j.vaccine.2023.12.033",
-      "pubpeer_url": null
+      "pubpeer_url": null,
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1016%2Fj.vaccine.2023.12.033"
     },
     {
       "doi": "10.1016/j.vaccine.2025.127273",
@@ -103,7 +105,8 @@
       "year": 2025,
       "research_field": "information",
       "paper_url": "https://doi.org/10.1016/j.vaccine.2025.127273",
-      "pubpeer_url": "https://pubpeer.com/publications/3DACFE61A766A20E89D42E2177C585"
+      "pubpeer_url": "https://pubpeer.com/publications/3DACFE61A766A20E89D42E2177C585",
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1016%2Fj.vaccine.2025.127273"
     },
     {
       "doi": "10.1016/j.vaccine.2026.128544",
@@ -143,7 +146,8 @@
       "year": 2026,
       "research_field": "vaccines",
       "paper_url": "https://doi.org/10.1016/j.vaccine.2026.128544",
-      "pubpeer_url": null
+      "pubpeer_url": null,
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1016%2Fj.vaccine.2026.128544"
     },
     {
       "doi": "10.1017/s0950268826101873",
@@ -157,7 +161,8 @@
       "year": 2026,
       "research_field": "epidemiology",
       "paper_url": "https://doi.org/10.1017/s0950268826101873",
-      "pubpeer_url": null
+      "pubpeer_url": null,
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1017%2Fs0950268826101873"
     },
     {
       "doi": "10.1038/s41598-023-34498-w",
@@ -174,7 +179,8 @@
       "year": 2023,
       "research_field": "policy",
       "paper_url": "https://doi.org/10.1038/s41598-023-34498-w",
-      "pubpeer_url": "https://pubpeer.com/publications/F695FA237DD0D31B8AA36ADE2F17D6"
+      "pubpeer_url": "https://pubpeer.com/publications/F695FA237DD0D31B8AA36ADE2F17D6",
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1038%2Fs41598-023-34498-w"
     },
     {
       "doi": "10.1038/s41598-023-44942-6",
@@ -192,7 +198,8 @@
       "year": 2023,
       "research_field": "vaccines",
       "paper_url": "https://doi.org/10.1038/s41598-023-44942-6",
-      "pubpeer_url": "https://pubpeer.com/publications/C8F81075DD67059C6CA7E76D420608"
+      "pubpeer_url": "https://pubpeer.com/publications/C8F81075DD67059C6CA7E76D420608",
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1038%2Fs41598-023-44942-6"
     },
     {
       "doi": "10.1080/09581596.2025.2598713",
@@ -210,7 +217,8 @@
       "year": 2026,
       "research_field": "nutrition",
       "paper_url": "https://doi.org/10.1080/09581596.2025.2598713",
-      "pubpeer_url": null
+      "pubpeer_url": null,
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1080%2F09581596.2025.2598713"
     },
     {
       "doi": "10.1098/rsos.202169",
@@ -226,7 +234,8 @@
       "year": 2021,
       "research_field": "epidemiology",
       "paper_url": "https://doi.org/10.1098/rsos.202169",
-      "pubpeer_url": null
+      "pubpeer_url": null,
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.1098%2Frsos.202169"
     },
     {
       "doi": "10.31662/jmaj.2023-0019",
@@ -237,7 +246,8 @@
       "year": 2023,
       "research_field": "vaccines",
       "paper_url": "https://doi.org/10.31662/jmaj.2023-0019",
-      "pubpeer_url": null
+      "pubpeer_url": null,
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.31662%2Fjmaj.2023-0019"
     },
     {
       "doi": "10.3389/fpubh.2026.1805589",
@@ -251,7 +261,8 @@
       "year": 2026,
       "research_field": "information",
       "paper_url": "https://doi.org/10.3389/fpubh.2026.1805589",
-      "pubpeer_url": "https://pubpeer.com/publications/101E98C931425D9FB901DE75456843"
+      "pubpeer_url": "https://pubpeer.com/publications/101E98C931425D9FB901DE75456843",
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.3389%2Ffpubh.2026.1805589"
     },
     {
       "doi": "10.3390/jcm10030398",
@@ -265,7 +276,8 @@
       "year": 2021,
       "research_field": "policy",
       "paper_url": "https://doi.org/10.3390/jcm10030398",
-      "pubpeer_url": null
+      "pubpeer_url": null,
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.3390%2Fjcm10030398"
     },
     {
       "doi": "10.3390/v15010223",
@@ -279,7 +291,8 @@
       "year": 2023,
       "research_field": "epidemiology",
       "paper_url": "https://doi.org/10.3390/v15010223",
-      "pubpeer_url": null
+      "pubpeer_url": null,
+      "pubpeer_search_url": "https://pubpeer.com/search?q=10.3390%2Fv15010223"
     }
   ],
   "commentaries": [],
