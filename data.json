@@ -1,7 +1,7 @@
 {
-  "schema_version": 4,
+  "schema_version": 5,
   "service": "George Research Watch",
-  "generated_at": "2026-11-28T01:04:03.510698+00:00",
+  "generated_at": "2026-11-28T02:25:55.185370+00:00",
   "papers": [
     {
       "doi": "10.1016/j.idm.2024.08.002",
