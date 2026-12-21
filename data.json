@@ -1,7 +1,7 @@
 {
   "schema_version": 6,
   "service": "George Research Watch",
-  "generated_at": "2026-12-19T04:20:33.687615+00:00",
+  "generated_at": "2026-12-21T15:45:32.248406+00:00",
   "papers": [
     {
       "doi": "10.1016/j.idm.2024.08.002",
@@ -331,21 +331,21 @@
         "history": "544fc62f19e1d1af14aaa14b6996b91ce1b5e11499b592ac455360648ea5965a"
       },
       "counts": {
-        "count": 2,
+        "count": 3,
         "delta": 0,
         "availability": "known",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
-        "date": "2026-12-03",
+        "date": "2026-12-18",
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -1811,6 +1811,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": 2,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 1,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -1825,18 +2137,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -3302,6 +3614,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -3316,18 +3940,18 @@
         "count": 1,
         "delta": 0,
         "availability": "known",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": "2026-08-10",
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -4793,6 +5417,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": 1,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -4807,18 +5743,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -6284,6 +7220,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -6298,18 +7546,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -7775,6 +9023,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -7787,20 +9347,20 @@
       },
       "counts": {
         "count": 6,
-        "delta": 3,
+        "delta": 0,
         "availability": "known",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": "2026-12-18",
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -9266,6 +10826,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": 6,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -9280,18 +11152,18 @@
         "count": 15,
         "delta": 0,
         "availability": "known",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": "2026-11-04",
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -10757,6 +12629,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": 15,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -10771,18 +12955,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -12248,6 +14432,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -12262,18 +14758,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -13739,6 +16235,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -13753,18 +16561,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -14078,6 +16886,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -14092,18 +17212,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -15569,6 +18689,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -15583,18 +19015,18 @@
         "count": 3,
         "delta": 0,
         "availability": "known",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": "2026-08-07",
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -17060,6 +20492,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": 3,
+          "delta": 0,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -17074,18 +20818,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -18551,6 +22295,318 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     },
@@ -18565,18 +22621,18 @@
         "count": null,
         "delta": null,
         "availability": "unknown",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "last_comment": {
         "date": null,
         "precision": "day",
-        "observed_at": "2026-12-19T04:20:33.391968+00:00",
+        "observed_at": "2026-12-21T15:45:31.965394+00:00",
         "source": "official_cache",
         "source_fetched_at": null,
-        "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
       },
       "history": [
         {
@@ -20042,15 +24098,327 @@
           "source": "official_cache",
           "source_fetched_at": null,
           "cache_read_at": "2026-12-19T04:20:33.391968+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:20:36.025243+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:20:36.025243+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:35.895218+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:35.895218+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T04:50:36.080530+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T04:50:36.080530+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:46:42.838106+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:46:42.838106+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T13:51:12.906566+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T13:51:12.906566+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:16:42.904851+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:16:42.904851+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:21:13.073527+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:21:13.073527+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:46:41.720852+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:46:41.720852+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T14:51:11.995889+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T14:51:11.995889+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:16:41.791575+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:16:41.791575+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T15:21:12.133563+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T15:21:12.133563+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:01:08.732935+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:01:08.732935+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:05:39.214493+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:05:39.214493+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:31:08.618625+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:31:08.618625+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-19T23:35:39.172718+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-19T23:35:39.172718+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T00:01:08.400022+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T00:01:08.400022+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:21:07.580308+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:21:07.580308+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:46:36.934811+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:46:36.934811+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T07:51:07.796359+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T07:51:07.796359+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:16:37.000670+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:16:37.000670+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:21:07.965793+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:21:07.965793+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T08:46:37.048422+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T08:46:37.048422+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:02:03.452197+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:02:03.452197+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:27:32.427652+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:27:32.427652+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-20T14:32:03.738520+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-20T14:32:03.738520+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T09:42:24.327305+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T09:42:24.327305+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T11:43:20.670842+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T11:43:20.670842+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:08:49.333284+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:08:49.333284+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:13:20.898110+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:13:20.898110+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T12:38:49.384641+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T12:38:49.384641+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T13:45:31.358763+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T13:45:31.358763+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:10:59.754885+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:10:59.754885+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:15:31.513517+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:15:31.513517+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:40:59.812121+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:40:59.812121+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T14:45:31.661491+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T14:45:31.661491+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:10:59.891941+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:10:59.891941+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:15:31.819297+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:15:31.819297+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:40:59.950272+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:40:59.950272+00:00"
+        },
+        {
+          "count": null,
+          "delta": null,
+          "observed_at": "2026-12-21T15:45:31.965394+00:00",
+          "source": "official_cache",
+          "source_fetched_at": null,
+          "cache_read_at": "2026-12-21T15:45:31.965394+00:00"
         }
       ]
     }
   ],
   "pubpeer_summary": {
-    "confirmed_comments": 27,
+    "confirmed_comments": 28,
     "papers_with_comments": 5,
     "known_papers": 5,
     "unknown_or_unpublished": 9,
-    "observed_at": "2026-12-19T04:20:33.391968+00:00"
+    "observed_at": "2026-12-21T15:45:31.965394+00:00"
   }
 }
